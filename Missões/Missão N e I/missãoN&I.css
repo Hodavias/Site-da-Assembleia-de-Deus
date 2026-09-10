@@ -46,12 +46,9 @@ body{
 
 .text{
     color:rgb(134, 8, 8);
-    text-align:center ;
-    font-weight: 600;
 background: url(imagens/Missão\ internacional.jpeg);
 object-fit: cover;
-
-height: 400px;
+height: 700px;
 width: 100%;
 border-bottom: 20px;
 font-size: 50px;
@@ -114,6 +111,102 @@ font-weight: 500;
     /* suavidade no hover */
 }
 
+/* Parte aonde ficam as duas outras sub missões */ 
+
+.devaise-mission{
+ display: flex;
+    justify-content: space-between;
+    margin-top: 5%;
+}
+.box-mission{
+    font-size: 0.7rem;
+    width: 45%;
+    height: 22rem;
+    margin: 1.5%;
+background-color: var(--background-color);
+    flex-direction: column;
+    text-align: left;
+border-radius: 15px;
+}
+#box-mission-1{
+background-image: url(imagens/ChatGPT\ Image\ 10\ de\ set.\ de\ 2026\,\ 20_17_16.png);
+  background-size: cover; /* Ou contain, ou 100% 100% */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+#box-mission-2{
+background-image: url();
+}
+.box-mission:hover {
+    box-shadow: 0 10px 20px var(--background-color);
+    transform: translateY(-5px) scale(1);
+    /* aumenta o tamanho do card */
+    transition: all 0.5s ease;
+}
+.box-mission:not(:hover) {
+    transition: transform 0.5s ease-in;
+    /* mais lento ao voltar */
+    transition: 0.4s ease;
+    /* suavidade no hover */
+}
+.box-mission div{
+margin-top: 10rem;
+  padding: 3rem 6rem 1.5rem 2rem;
+background: #08122A;
+background: linear-gradient(0deg,rgba(8, 18, 42, 1) 11%, rgba(11, 71, 67, 0.67) 57%, rgba(235, 250, 252, 0) 100%);
+ background-size: cover; /* Ou contain, ou 100% 100% */
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow: hidden;
+}
+
+.box-mission div p, button{
+    margin-top: 1rem;
+}
+
+.box-mission div button{
+    background: none;
+    width: 50%;
+    height: 25%;
+    padding: 0.3rem 0.5rem;
+    border-radius: 10px;
+    color:#2FD7BD ;
+    font-weight: 600;
+    border-color:#2FD7BD ;
+    cursor: pointer;
+}
+
+.box-mission div button:hover{
+    background-color: #2FD7BD ;
+    transform: translateY(-5px) scale(1);
+    /* aumenta o tamanho do card */
+    transition: all 0.2s ease;
+    color:#08122A;
+}
+.box-mission div button:not(:hover) {
+
+    transition: transform 0.2s ease-in;
+    /* mais lento ao voltar */
+    transition: 0.2s ease;
+    /* suavidade no hover */
+}
+.box-mission div button:hover i{
+ transform: translateX(10px) scale(1.05);
+   transition: all 0.2s ease;
+}
+.box-mission div button:not(:hover i) {
+    transition: transform 0.5s ease-in;
+    /* mais lento ao voltar */
+    transition: 0.5s ease;
+    /* suavidade no hover */
+}
+.box-mission div h1{
+    color: #EEF4F5;
+}
+.box-mission div p{
+    color: #95ACC2;
+    font-weight: 600;
+}
 
 .container{
   display: flex;
@@ -132,11 +225,11 @@ font-weight: 500;
 
 .pontos:hover{
  box-shadow: 0 10px 20px var(--background-color);
-    transform: translateY(-10px) scale(1.05);
+    transform: translateY(-3px) scale(1);
     /* aumenta o tamanho do card */
     transition: all 0.5s ease;
 color: var(--background-color) ;
-background-color: var(--text-color);
+
 width: 500px;
 left: 10px;
 border-radius: 20px;
@@ -213,7 +306,7 @@ border-radius: 20px;
 
 .image-social:hover {
     box-shadow: 0 10px 20px var(--primary-color);
-    transform: translateY(-10px) scale(1.05);
+    transform: translateY(-3px) scale(1.05);
     /* aumenta o tamanho do card */
     transition: all 0.5s ease;
 
@@ -424,6 +517,7 @@ border-radius: 15px;
     font-size: 1.5rem;
 padding-top:50% ;
 border-radius: 0rem;
+height: 38rem;
 }
 
 /* parte de apresentação */ 
@@ -439,6 +533,23 @@ margin: 3rem 0 2rem 1rem;
     font-size: 1rem;
     font-weight: 400;
 }
+/* Parte das duas sub missões */
+.devaise-mission{
+    display: flex;
+    flex-direction: column;
+}
+
+.box-mission {
+    width: 100%;
+    margin-top: 20%;
+}
+
+.box-mission div{
+      padding: 3rem 6rem 1.5rem 2rem;
+      margin-top: 30%;
+      overflow: hidden;
+}
+
 
 /* Parte dos pontos principais e das fotos */ 
 .container{
